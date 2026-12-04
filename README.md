@@ -519,17 +519,24 @@ I am particularly interested in transforming academic knowledge into practical t
 
 ---
 
-# 🤝 Let's Connect
+
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-blue?style=for-the-badge&logo=gmail"/>
+  <a href="mailto:thijienchikot501@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+
+  <a href="https://www.linkedin.com/in/thijien-chikot-74a9b8259/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/thijienchikot">
-    <img src="https://img.shields.io/badge/GitHub-Thijien-181717?style=for-the-badge&logo=github"/>
+
+  <a href="https://github.com/thijienchikot501">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://www.kaggle.com/thijienchikot">
+    <img src="https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
   </a>
 </p>
 
